@@ -1,0 +1,3 @@
+[submodule "sas"]
+	path = sas
+	url = https://github.com/bartponikiewski/arma3-sas.git
